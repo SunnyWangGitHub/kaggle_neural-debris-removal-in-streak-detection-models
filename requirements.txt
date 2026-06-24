@@ -1,0 +1,8 @@
+numpy
+pandas
+opencv-python-headless
+tqdm
+torch
+torchvision
+setuptools<81
+

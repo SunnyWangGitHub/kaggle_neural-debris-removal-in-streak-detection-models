@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets: never commit real Kaggle credentials.
+.env
+kaggle.json
+access_token
+kaggle_key.txt
+
+# Competition data and generated artifacts.
+data/
+input/
+outputs/
+working/
+*.pth
+*.pt
+submission.csv
+*.zip
+
